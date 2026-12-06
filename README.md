@@ -1,4 +1,4 @@
-# Applied Machine Learning & Data Analytics Portfolio
+# Machine Learning & Data Analytics Portfolio
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Scikit-learn](https://img.shields.io/badge/Scikit--learn-ML%20Pipelines-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
