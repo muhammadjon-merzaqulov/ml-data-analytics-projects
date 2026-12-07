@@ -20,13 +20,8 @@ __pycache__/
 .env
 .env.*
 
-# Large Datasets (> 5 MB) — documented in datasets/README.md
-datasets/Nashville Housing Data for Data Cleaning.xlsx
-
 # Generated Notebook Outputs
 data_ready.db
 *.db
 *.sqlite
 *.sqlite3
-df.xlsx
-model_predictions.xlsx
