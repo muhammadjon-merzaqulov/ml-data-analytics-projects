@@ -15,7 +15,7 @@ A curated, reproducible collection of end-to-end **Machine Learning, Econometric
 ## Repository Architecture
 
 ```text
-applied-ml-and-data-analytics/
+ml-data-analytics-projects/
 ├── README.md
 ├── requirements.txt
 ├── .gitignore
@@ -101,8 +101,8 @@ All local datasets (`< 5 MB`) reside in [`datasets/`](datasets/) with updated re
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/muhammadjon-merzaqulov/applied-ml-and-data-analytics.git
-cd applied-ml-and-data-analytics
+git clone https://github.com/muhammadjon-merzaqulov/ml-data-analytics-projects.git
+cd ml-data-analytics-projects
 
 # 2. Create and activate a virtual environment
 python3 -m venv .venv
